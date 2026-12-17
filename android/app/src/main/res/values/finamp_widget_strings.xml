@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="finamp_widget_description">Finamp music player controls</string>
+    <string name="finamp_widget_artwork">Current album artwork</string>
+    <string name="finamp_widget_previous">Previous track</string>
+    <string name="finamp_widget_play_pause">Play or pause</string>
+    <string name="finamp_widget_next">Next track</string>
+    <string name="finamp_widget_shuffle">Toggle shuffle</string>
+    <string name="finamp_widget_repeat">Cycle repeat mode</string>
+    <string name="finamp_widget_favorite">Toggle favorite</string>
+</resources>

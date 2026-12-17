@@ -13,7 +13,7 @@
          FlutterApplication and put your custom class here. -->
   <application
     android:name="${applicationName}"
-    android:label="@string/app_name"
+    android:label="Finamp Version Slime"
     android:icon="@mipmap/ic_launcher"
     android:localeConfig="@xml/locales_config"
     android:appCategory="audio"
@@ -75,6 +75,15 @@
         <action android:name="android.media.browse.MediaBrowserService" />
       </intent-filter>
     </service>
+
+    <receiver android:name=".FinampWidgetProvider" android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/finamp_widget_info" />
+    </receiver>
+
+    <receiver android:name=".FinampWidgetActionReceiver" android:exported="false" />
 
     <receiver android:name="com.ryanheise.audioservice.MediaButtonReceiver" android:exported="true">
       <intent-filter>
